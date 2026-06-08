@@ -18,3 +18,7 @@ Thumbs.db
 
 # Outputs
 examples/sample_report.md
+# User's own feed data (template is tracked)
+douyin_feed_log.csv
+my_feed*.csv
+my_feed*.xlsx
